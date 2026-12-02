@@ -20,7 +20,7 @@ Below are selected recent publications. A complete list can be found on my [CV](
 
 * M. Heinkenschloss and **J. D. Steinman**. *Rockafellian relaxation for optimization with model inexactness.* Preprint forthcoming.
 * M. Heinkenschloss and **J. D. Steinman**. *Sensitivity-guided surrogate refinement for optimization with model inexactness.* Preprint forthcoming.
-* A. Javeed, D. P. Kouri, D. Ridzal, I. M. Ross, and **J. D. Steinman**. *Matrix-free linear algebra for trajectory optimization.* Submitted to the Journal of Guidance, Control, and Dynamics, 2025.
+* A. Javeed, D. P. Kouri, D. Ridzal, I. M. Ross, and **J. D. Steinman**. *Matrix-free linear algebra for trajectory optimization.* Submitted to the Journal of Guidance, Control, and Dynamics, 2024.
 
 ### Master's Thesis
 
